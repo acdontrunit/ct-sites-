@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>La Casa de la Bachata™ | Traditional Bachata Events · USA Tour</title>
+<meta name="description" content="La Casa de la Bachata™ brings traditional Dominican bachata, típico, salsa and dembow to cities across the USA. See upcoming tour dates and tickets.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Titan+One&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#0b4fd8; --blue2:#2f7cf6; --sky:#3d8bff; --red:#e11d2e; --red2:#c8102e;
+  --cream:#fff7e6; --sand:#ffe9bf; --yellow:#ffc72c; --ink:#141a33; --white:#fff;
+  --display:'Titan One','Arial Black',Impact,sans-serif;
+  --body:'Nunito',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--cream);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1160px,92%);margin:0 auto}
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:.01em;margin:0;line-height:1.05}
+.flagbar{height:10px;background:linear-gradient(90deg,var(--blue) 0 25%,#fff 25% 37.5%,var(--red) 37.5% 62.5%,#fff 62.5% 75%,var(--blue) 75% 100%)}
+.flagbar.thin{height:6px}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,247,230,.94);backdrop-filter:blur(8px);border-bottom:3px solid var(--ink)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:52px;height:52px;border-radius:50%;border:3px solid var(--ink);object-fit:cover}
+.brand span{font-family:var(--display);font-size:1.05rem;line-height:1;color:var(--blue)}
+.brand small{display:block;font-family:var(--body);font-weight:800;font-size:.7rem;letter-spacing:.18em;color:var(--red);text-transform:uppercase;margin-top:3px}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;align-items:center}
+nav a{text-decoration:none;font-weight:800;font-size:.95rem}
+nav a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:900;text-decoration:none;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s;font-size:1rem}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 var(--ink)}
+.btn.red{background:var(--red);color:#fff}
+.btn.yellow{background:var(--yellow);color:var(--ink)}
+.btn.white{background:#fff;color:var(--ink)}
+.btn.blue{background:var(--blue);color:#fff}
+.btn.small{padding:9px 16px;font-size:.9rem;box-shadow:3px 3px 0 var(--ink)}
+.menuBtn{display:none;background:var(--yellow);border:3px solid var(--ink);border-radius:12px;padding:6px 12px;font-size:1.3rem;font-weight:900;cursor:pointer}
+
+/* hero */
+.hero{position:relative;background:var(--sky) url('img/hero-palms.webp') center 30%/cover no-repeat;overflow:hidden;border-bottom:3px solid var(--ink)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,90,230,.55) 0%,rgba(20,90,230,.25) 45%,rgba(10,40,120,.55) 100%)}
+.heroGrid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:64px 0 110px}
+.heroText{color:#fff}
+.pill{display:inline-block;background:var(--yellow);color:var(--ink);border:3px solid var(--ink);border-radius:999px;padding:6px 16px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;box-shadow:3px 3px 0 var(--ink)}
+.hero h1{margin:18px 0 0}
+.hero h1 img{width:min(520px,100%);filter:drop-shadow(6px 6px 0 rgba(0,0,0,.35))}
+.hero h1 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.tagline{font-family:var(--display);font-size:clamp(1.3rem,2.6vw,2rem);margin:18px 0 6px;text-shadow:3px 3px 0 rgba(0,0,0,.35)}
+.hero p.lead{font-size:1.12rem;font-weight:600;max-width:520px;margin:8px 0 26px;text-shadow:0 1px 6px rgba(0,0,0,.35)}
+.ctaRow{display:flex;flex-wrap:wrap;gap:14px}
+.nextCard{background:#fff;border:3px solid var(--ink);border-radius:26px;box-shadow:8px 8px 0 var(--ink);overflow:hidden;transform:rotate(2deg)}
+.nextCard .top{background:var(--red);color:#fff;padding:12px 20px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;font-size:.82rem;display:flex;justify-content:space-between;border-bottom:3px solid var(--ink)}
+.nextCard .body{padding:22px 22px 24px}
+.nextCard .date{display:flex;align-items:center;gap:16px}
+.cal{flex:0 0 auto;width:84px;border:3px solid var(--ink);border-radius:14px;overflow:hidden;text-align:center;background:var(--cream)}
+.cal b{display:block;background:var(--blue);color:#fff;font-size:.8rem;letter-spacing:.14em;padding:4px 0;text-transform:uppercase}
+.cal span{display:block;font-family:var(--display);font-size:2.1rem;padding:6px 0 8px}
+.nextCard h3{font-size:1.7rem;color:var(--blue)}
+.nextCard .sub{font-weight:800;margin-top:4px}
+.nextCard ul{list-style:none;padding:0;margin:14px 0 18px;font-weight:700}
+.nextCard li{padding:4px 0;border-bottom:2px dashed #e3d4b0}
+.wave{position:absolute;left:0;right:0;bottom:-1px;height:70px;width:100%}
+
+/* marquee */
+.marquee{background:var(--ink);color:#fff;overflow:hidden;border-bottom:3px solid var(--ink);padding:12px 0}
+.track{display:flex;gap:0;white-space:nowrap;animation:scroll 28s linear infinite;width:max-content}
+.track span{font-family:var(--display);font-size:1.5rem;padding:0 18px;letter-spacing:.04em}
+.track span:nth-child(4n+1){color:var(--yellow)}
+.track span:nth-child(4n+2){color:#fff}
+.track span:nth-child(4n+3){color:#ff6b78}
+.track span:nth-child(4n+4){color:#7fb0ff}
+.track i{font-style:normal;color:var(--red);font-size:1.3rem}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.track{animation:none}}
+
+section{padding:78px 0}
+.kicker{display:inline-block;font-weight:900;letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;color:var(--red);margin-bottom:10px}
+.secHead{text-align:center;max-width:760px;margin:0 auto 44px}
+.secHead h2{font-size:clamp(2rem,4.4vw,3.2rem);color:var(--blue);text-shadow:3px 3px 0 var(--yellow)}
+.secHead p{font-size:1.08rem;font-weight:600;margin:16px 0 0}
+
+/* vibe */
+.vibe{background:var(--cream)}
+.vibeGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.tile{border:3px solid var(--ink);border-radius:22px;padding:24px 20px;box-shadow:5px 5px 0 var(--ink);background:#fff}
+.tile:nth-child(1){background:var(--blue);color:#fff}
+.tile:nth-child(2){background:var(--yellow)}
+.tile:nth-child(3){background:#fff}
+.tile:nth-child(4){background:var(--red);color:#fff}
+.tile .ico{font-size:2rem;line-height:1}
+.tile h3{font-size:1.6rem;margin:12px 0 8px}
+.tile p{margin:0;font-weight:600;font-size:.97rem}
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center;margin-top:64px}
+.photoStack{position:relative;padding:0 0 40px 30px}
+.photoStack img.main{border:3px solid var(--ink);border-radius:26px;box-shadow:8px 8px 0 var(--red);aspect-ratio:4/5;object-fit:cover;object-position:60% 50%;width:88%}
+.photoStack img.small{position:absolute;right:0;bottom:0;width:52%;height:auto;border:3px solid var(--ink);border-radius:20px;box-shadow:6px 6px 0 var(--blue);aspect-ratio:4/3;object-fit:cover;transform:rotate(-3deg)}
+.about h2{font-size:clamp(1.8rem,3.6vw,2.7rem);color:var(--blue);margin-bottom:16px}
+.about p{font-weight:600;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.chip{background:#fff;border:2.5px solid var(--ink);border-radius:999px;padding:6px 14px;font-weight:800;font-size:.92rem}
+
+/* tour */
+.tour{background:var(--blue);color:#fff;position:relative;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+.tour .secHead h2{color:#fff;text-shadow:4px 4px 0 var(--red)}
+.tour .kicker{color:var(--yellow)}
+.tour .secHead p{color:#eaf1ff}
+.tourGrid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.event{display:grid;grid-template-columns:120px 1fr;background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:22px;box-shadow:7px 7px 0 rgba(0,0,0,.55);overflow:hidden}
+.stub{background:var(--yellow);border-right:3px dashed var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px 8px;text-align:center}
+.stub .m{font-weight:900;letter-spacing:.16em;text-transform:uppercase;font-size:.85rem;color:var(--red)}
+.stub .d{font-family:var(--display);font-size:3rem;line-height:1;margin:4px 0}
+.stub .w{font-weight:800;font-size:.85rem}
+.event .info{padding:20px 22px}
+.event .city{font-family:var(--display);font-size:1.9rem;color:var(--blue);line-height:1}
+.event .title{font-weight:800;margin:8px 0 4px}
+.event .meta{font-weight:700;color:#3b4266;font-size:.95rem}
+.event .meta span{display:block}
+.event .note{display:inline-block;margin-top:8px;background:var(--sand);border-radius:8px;padding:3px 10px;font-weight:800;font-size:.85rem}
+.event .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.soon{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:var(--red);border:3px solid var(--ink);border-radius:22px;padding:20px 26px;box-shadow:7px 7px 0 rgba(0,0,0,.55)}
+.soon h3{font-size:1.8rem}
+.soon p{margin:4px 0 0;font-weight:700}
+.road{margin-top:46px;text-align:center}
+.road h3{font-size:1.3rem;color:var(--yellow);margin-bottom:14px}
+.road .chips{justify-content:center}
+.road .chip{background:rgba(255,255,255,.12);border-color:#fff;color:#fff}
+
+/* vip */
+.vip{background:var(--sand)}
+.vipGrid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.vipImg{position:relative}
+.vipImg img{border:3px solid var(--ink);border-radius:26px;box-shadow:8px 8px 0 var(--blue);aspect-ratio:4/3;object-fit:cover;width:100%;height:auto}
+.vipImg .badge{position:absolute;top:-18px;left:-10px;background:var(--red);color:#fff;border:3px solid var(--ink);border-radius:999px;padding:8px 18px;font-family:var(--display);font-size:1.1rem;transform:rotate(-6deg);box-shadow:3px 3px 0 var(--ink)}
+.vip h2{font-size:clamp(1.9rem,3.8vw,2.8rem);color:var(--blue);margin-bottom:14px}
+.vip p{font-weight:600;font-size:1.05rem}
+.vipList{list-style:none;padding:0;margin:16px 0 24px}
+.vipList li{position:relative;padding:7px 0 7px 34px;font-weight:700}
+.vipList li::before{content:"◆";position:absolute;left:0;top:6px;color:var(--red);font-size:1.1rem}
+
+/* gallery */
+.gallery{background:var(--cream)}
+.galGrid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:16px}
+.galGrid figure{margin:0;border:3px solid var(--ink);border-radius:20px;overflow:hidden;box-shadow:5px 5px 0 var(--ink);position:relative}
+.galGrid img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.galGrid figure:hover img{transform:scale(1.05)}
+.galGrid .tall{grid-row:span 2}
+.galGrid .wide{grid-column:span 2}
+
+/* partners */
+.partners{background:var(--red);color:#fff;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);position:relative;overflow:hidden}
+.pGrid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.partners h2{font-size:clamp(2rem,4.2vw,3.1rem);text-shadow:4px 4px 0 var(--ink)}
+.partners p{font-weight:600;font-size:1.08rem}
+.partners .kicker{color:var(--yellow)}
+.steps{display:grid;gap:14px;margin:22px 0 28px}
+.step{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.12);border:2.5px solid #fff;border-radius:16px;padding:12px 16px;font-weight:700}
+.step b{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:var(--yellow);color:var(--ink);display:grid;place-items:center;font-family:var(--display);border:2.5px solid var(--ink)}
+.partnerImg img{border:3px solid var(--ink);border-radius:26px;box-shadow:8px 8px 0 var(--ink);aspect-ratio:4/3;object-fit:cover;transform:rotate(2deg);width:100%;height:auto}
+
+/* socials */
+.social{background:var(--cream);text-align:center}
+.socialLinks{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:10px}
+.socialLinks a{display:inline-flex;align-items:center;gap:10px;background:#fff;border:3px solid var(--ink);border-radius:18px;padding:14px 22px;font-weight:900;text-decoration:none;box-shadow:4px 4px 0 var(--ink)}
+.socialLinks a:hover{background:var(--yellow)}
+.socialLinks .ic{font-size:1.3rem}
+
+footer{background:var(--ink);color:#fff;text-align:center;padding:34px 0 30px}
+footer img{width:64px;height:64px;border-radius:50%;border:3px solid #fff;margin:0 auto 12px}
+footer .fname{font-family:var(--display);font-size:1.3rem}
+footer p{margin:8px 0;font-weight:600;color:#cfd6ee;font-size:.92rem}
+footer .draft{display:inline-block;margin-top:10px;border:2px solid var(--yellow);color:var(--yellow);border-radius:999px;padding:6px 16px;font-weight:800}
+
+@media (max-width:960px){
+  .heroGrid{grid-template-columns:1fr;padding:44px 0 100px}
+  .nextCard{transform:none;max-width:520px}
+  .vibeGrid{grid-template-columns:repeat(2,1fr)}
+  .about,.vipGrid,.pGrid{grid-template-columns:1fr}
+  .photoStack{max-width:460px;margin:0 auto}
+  .galGrid{grid-template-columns:repeat(2,1fr);grid-auto-rows:180px}
+  .partnerImg{max-width:520px}
+}
+@media (max-width:760px){
+  .menuBtn{display:block}
+  nav ul{display:none;position:absolute;left:0;right:0;top:100%;background:var(--cream);flex-direction:column;gap:0;border-bottom:3px solid var(--ink);padding:8px 4%}
+  nav ul.open{display:flex}
+  nav ul li{width:100%}
+  nav ul a{display:block;padding:12px 6px}
+  .tourGrid{grid-template-columns:1fr}
+  section{padding:58px 0}
+}
+@media (max-width:480px){
+  .vibeGrid{grid-template-columns:1fr}
+  .event{grid-template-columns:92px 1fr}
+  .stub .d{font-size:2.3rem}
+  .event .city{font-size:1.55rem}
+  .galGrid{grid-auto-rows:150px;gap:12px}
+  .brand span{font-size:.92rem}
+}
+</style>
+</head>
+<body>
+<div class="flagbar"></div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="La Casa de la Bachata home">
+      <img src="img/logo-badge.webp" alt="La Casa de la Bachata logo" width="52" height="52">
+      <span>La Casa de la Bachata<small>Traditional Bachata · USA</small></span>
+    </a>
+    <button class="menuBtn" id="menuBtn" aria-expanded="false" aria-controls="navlinks" aria-label="Menu">☰</button>
+    <nav>
+      <ul id="navlinks">
+        <li><a href="#tour">USA Tour</a></li>
+        <li><a href="#vibe">The Vibe</a></li>
+        <li><a href="#vip">VIP</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#partners">Venues</a></li>
+        <li><a class="btn red small" href="https://www.eventbrite.com/o/la-casa-de-la-bachata-121115158722" target="_blank" rel="noopener">Tickets</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap heroGrid">
+    <div class="heroText">
+      <span class="pill">🇩🇴 Traditional Bachata Events · USA Tour</span>
+      <h1><span class="sr">La Casa de la Bachata</span><img src="img/logo-wordmark.webp" alt="La Casa de la Bachata" width="808" height="510"></h1>
+      <p class="tagline">Bachata · Típico · Salsa · Dembow</p>
+      <p class="lead">The home of traditional bachata. La Casa de la Bachata™ brings Dominican music, culture and a dance floor that stays moving to cities across the USA, with nights built for bachateros, beginners and everyone in between.</p>
+      <div class="ctaRow">
+        <a class="btn yellow" href="#tour">See tour dates</a>
+        <a class="btn white" href="https://www.instagram.com/lacasadelabachata/" target="_blank" rel="noopener">Follow @lacasadelabachata</a>
+      </div>
+    </div>
+    <aside class="nextCard" aria-label="Next event">
+      <div class="top"><span>Next stop</span><span>USA Tour</span></div>
+      <div class="body">
+        <div class="date">
+          <div class="cal"><b>Dec</b><span>19</span></div>
+          <div>
+            <h3>Atlanta</h3>
+            <div class="sub">Atlanta's Biggest Dominican Bachata Day Party</div>
+          </div>
+        </div>
+        <ul>
+          <li>Saturday, December 19, 2026 · 2 PM – 7 PM</li>
+          <li>Zona Caribbean · Norcross, GA</li>
+          <li>Dancing · Food · VIP Sections · Hookah</li>
+        </ul>
+        <a class="btn red" href="https://www.eventbrite.com/e/atlantas-biggest-dominican-bachata-day-party-la-casa-de-la-bachatatm-tickets-2004211248797" target="_blank" rel="noopener">Get Atlanta tickets</a>
+      </div>
+    </aside>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C240,80 480,0 720,30 C960,60 1200,10 1440,40 L1440,70 L0,70 Z" fill="#fff7e6"/></svg>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>BACHATA</span><i>✦</i><span>TÍPICO</span><i>✦</i><span>SALSA</span><i>✦</i><span>DEMBOW</span><i>✦</i>
+    <span>BACHATA</span><i>✦</i><span>TÍPICO</span><i>✦</i><span>SALSA</span><i>✦</i><span>DEMBOW</span><i>✦</i>
+    <span>BACHATA</span><i>✦</i><span>TÍPICO</span><i>✦</i><span>SALSA</span><i>✦</i><span>DEMBOW</span><i>✦</i>
+    <span>BACHATA</span><i>✦</i><span>TÍPICO</span><i>✦</i><span>SALSA</span><i>✦</i><span>DEMBOW</span><i>✦</i>
+  </div>
+</div>
+
+<section class="vibe" id="vibe">
+  <div class="wrap">
+    <div class="secHead">
+      <span class="kicker">The sound of La Casa</span>
+      <h2>Mostly bachata, with the Dominican party staples</h2>
+      <p>Events lean heavily on traditional Dominican bachata, mixed with típico, salsa and dembow, with DJs, dancing and an authentic Dominican atmosphere.</p>
+    </div>
+    <div class="vibeGrid">
+      <div class="tile"><div class="ico">🎸</div><h3>Bachata</h3><p>Traditional Dominican bachata is the heart of the night, the music bachateros come for.</p></div>
+      <div class="tile"><div class="ico">🪗</div><h3>Típico</h3><p>Accordion-driven Dominican típico keeps the energy rootsy and close to the culture.</p></div>
+      <div class="tile"><div class="ico">💃</div><h3>Salsa</h3><p>Salsa brings another flavor to the floor for dancers who love every Latin rhythm.</p></div>
+      <div class="tile"><div class="ico">🔊</div><h3>Dembow</h3><p>Dembow turns up the party when the crowd wants to let loose.</p></div>
+    </div>
+
+    <div class="about">
+      <div class="photoStack">
+        <img class="main" src="img/event-crowd2.webp" alt="Crowd on the dance floor at a La Casa de la Bachata event" loading="lazy" width="1400" height="931">
+        <img class="small" src="img/dj.webp" alt="DJ spinning vinyl (placeholder photo)" loading="lazy" width="1200" height="800">
+      </div>
+      <div>
+        <span class="kicker">About La Casa</span>
+        <h2>A dance and nightlife experience built on bachata culture</h2>
+        <p>La Casa de la Bachata is dedicated to the music, culture and community of bachata. Its events bring dancers and music lovers together for nights of traditional bachata, Dominican rhythms and social dancing.</p>
+        <p>Whether you're an experienced dancer or simply love the music, come solo, bring your partner or pull up with your whole crew. Everyone is welcome.</p>
+        <div class="chips">
+          <span class="chip">🎧 DJs</span>
+          <span class="chip">🎓 Bachata classes at select events</span>
+          <span class="chip">🪩 Social dancing</span>
+          <span class="chip">🍹 Cocktails</span>
+          <span class="chip">🔞 21+</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tour" id="tour">
+  <div class="wrap">
+    <div class="secHead">
+      <span class="kicker">USA Tour</span>
+      <h2>Upcoming tour dates</h2>
+      <p>Find La Casa in your city. Tap an event for tickets and full details.</p>
+    </div>
+    <div class="tourGrid">
+      <article class="event">
+        <div class="stub"><span class="m">Dec</span><span class="d">19</span><span class="w">Saturday</span></div>
+        <div class="info">
+          <div class="city">Atlanta</div>
+          <div class="title">Atlanta's Biggest Dominican Bachata Day Party</div>
+          <div class="meta"><span>2 PM – 7 PM · Day party</span><span>Zona Caribbean, 4181 Steve Reynolds Blvd, Norcross, GA 30093</span></div>
+          <div class="actions">
+            <a class="btn red small" href="https://www.eventbrite.com/e/atlantas-biggest-dominican-bachata-day-party-la-casa-de-la-bachatatm-tickets-2004211248797" target="_blank" rel="noopener">Tickets on Eventbrite</a>
+          </div>
+        </div>
+      </article>
+      <article class="event">
+        <div class="stub"><span class="m">Jan</span><span class="d">15</span><span class="w">Friday</span></div>
+        <div class="info">
+          <div class="city">Holyoke</div>
+          <div class="title">Holyoke's Biggest Dominican Bachata Party</div>
+          <div class="meta"><span>9 PM – 2 AM</span><span>Ekko Bar &amp; Lounge, 268 Race St, Holyoke, MA 01040</span></div>
+          <span class="note">First time in Holyoke</span>
+          <div class="actions">
+            <a class="btn red small" href="https://www.eventbrite.com/e/holyokes-biggest-dominican-bachata-party-at-ekko-bar-lounge-tickets-2004324646974" target="_blank" rel="noopener">Tickets on Eventbrite</a>
+          </div>
+        </div>
+      </article>
+      <article class="event">
+        <div class="stub"><span class="m">Jan</span><span class="d">16</span><span class="w">Saturday</span></div>
+        <div class="info">
+          <div class="city">Boston</div>
+          <div class="title">Boston Dominican Party at Cocomango Speakeasy</div>
+          <div class="meta"><span>9 PM – 2 AM · Bachata class 9 – 10 PM, party 10 PM – 2 AM</span><span>Cocomango Speakeasy, 50 Cambridgepark Dr, Cambridge, MA 02140</span></div>
+          <div class="actions">
+            <a class="btn red small" href="https://www.eventbrite.com/e/boston-dominican-party-at-cocomango-speakeasy-la-casa-de-la-bachata-tickets-2004325565722" target="_blank" rel="noopener">Tickets on Eventbrite</a>
+          </div>
+        </div>
+      </article>
+      <article class="event">
+        <div class="stub"><span class="m">Jan</span><span class="d">23</span><span class="w">Saturday</span></div>
+        <div class="info">
+          <div class="city">Chicago</div>
+          <div class="title">Part II: Chicago's Biggest Dominican Party @ Jardín</div>
+          <div class="meta"><span>9 PM – 2:45 AM · Class 9 – 10 PM, dancing from 10 PM</span><span>Jardín GastroBar, 6431 Cermak Rd, Berwyn, IL 60402</span></div>
+          <div class="actions">
+            <a class="btn red small" href="https://www.eventbrite.com/e/part-ii-chicagos-biggest-dominican-party-la-casa-de-la-bachata-jardin-tickets-2005048649485" target="_blank" rel="noopener">Tickets on Eventbrite</a>
+          </div>
+        </div>
+      </article>
+      <div class="soon">
+        <div>
+          <h3>New Jersey · Coming soon</h3>
+          <p>Follow @lacasadelabachata for the announcement.</p>
+        </div>
+        <a class="btn yellow small" href="https://www.instagram.com/lacasadelabachata/" target="_blank" rel="noopener">Follow on Instagram</a>
+      </div>
+    </div>
+    <div class="road">
+      <h3>On the road with La Casa</h3>
+      <div class="chips">
+        <span class="chip">NYC</span><span class="chip">Boston</span><span class="chip">Hartford</span><span class="chip">New Haven</span><span class="chip">Stamford</span><span class="chip">Providence</span><span class="chip">Chicago</span><span class="chip">Milwaukee</span><span class="chip">Indianapolis</span><span class="chip">Ohio</span><span class="chip">Orlando</span><span class="chip">Tampa</span><span class="chip">Miami</span><span class="chip">Ft. Lauderdale</span><span class="chip">Los Angeles</span><span class="chip">San Juan, PR</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="vip" id="vip">
+  <div class="wrap vipGrid">
+    <div class="vipImg">
+      <span class="badge">VIP</span>
+      <img src="img/cocktails.webp" alt="Colorful cocktails on a bar counter (placeholder photo)" loading="lazy" width="1200" height="800">
+    </div>
+    <div>
+      <span class="kicker">VIP sections &amp; tables</span>
+      <h2>Celebrate with your crew in VIP</h2>
+      <p>VIP sections are available at La Casa events, with limited availability at some stops. For questions and VIP reservations, the team asks guests to message them directly.</p>
+      <ul class="vipList">
+        <li>DM <strong>@lacasadelabachata</strong> on Instagram or Facebook</li>
+        <li>Tell them your city, date and group size</li>
+        <li>VIP details can vary by venue, so check the event page for that stop</li>
+      </ul>
+      <div class="ctaRow">
+        <a class="btn red" href="https://www.instagram.com/lacasadelabachata/" target="_blank" rel="noopener">DM for VIP on Instagram</a>
+        <a class="btn white" href="https://www.eventbrite.com/cc/usa-tour-4838370" target="_blank" rel="noopener">See event pages</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="secHead">
+      <span class="kicker">Gallery</span>
+      <h2>Nights at La Casa</h2>
+      <p>Packed floors, good music and Dominican energy.</p>
+    </div>
+    <div class="galGrid">
+      <figure class="wide"><img src="img/event-crowd2.webp" alt="Crowd on the dance floor at a La Casa de la Bachata event" loading="lazy"></figure>
+      <figure class="tall"><img src="img/couple.webp" alt="Couple dancing (placeholder photo)" loading="lazy"></figure>
+      <figure><img src="img/party.webp" alt="Concert crowd with confetti (placeholder photo)" loading="lazy"></figure>
+      <figure class="wide"><img src="img/event-crowd.webp" alt="Guests dancing at a La Casa de la Bachata event" loading="lazy"></figure>
+      <figure><img src="img/dancefloor.webp" alt="People dancing at a party (placeholder photo)" loading="lazy"></figure>
+      <figure><img src="img/cocktails.webp" alt="Colorful cocktails (placeholder photo)" loading="lazy"></figure>
+      <figure><img src="img/caribbean-street.webp" alt="Colorful Caribbean street (placeholder photo)" loading="lazy"></figure>
+      <figure class="wide"><img src="img/bridgetown.webp" alt="Colorful Caribbean buildings (placeholder photo)" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="partners" id="partners">
+  <div class="wrap pGrid">
+    <div>
+      <span class="kicker">Venue partnerships</span>
+      <h2>Bring La Casa to your city</h2>
+      <p>La Casa de la Bachata partners with lounges, nightclubs and restaurants to bring traditional Dominican bachata nights to new cities. If you run a venue or promote events and want to host a stop on the tour, reach out.</p>
+      <div class="steps">
+        <div class="step"><b>1</b><span>Send a DM on Instagram to <strong>@lacasadelabachata</strong>.</span></div>
+        <div class="step"><b>2</b><span>Share your venue, city and the dates you have in mind.</span></div>
+        <div class="step"><b>3</b><span>The team will follow up about bringing La Casa to your floor.</span></div>
+      </div>
+      <a class="btn yellow" href="https://www.instagram.com/lacasadelabachata/" target="_blank" rel="noopener">Message @lacasadelabachata</a>
+    </div>
+    <div class="partnerImg">
+      <img src="img/bar.webp" alt="Bar in a nightclub (placeholder photo)" loading="lazy" width="1200" height="900">
+    </div>
+  </div>
+</section>
+
+<section class="social" id="social">
+  <div class="wrap">
+    <div class="secHead">
+      <span class="kicker">Stay connected</span>
+      <h2>Follow the tour</h2>
+      <p>New dates, flyers and ticket drops are posted on social media first.</p>
+    </div>
+    <div class="socialLinks">
+      <a href="https://www.instagram.com/lacasadelabachata/" target="_blank" rel="noopener"><span class="ic">📸</span> Instagram</a>
+      <a href="https://www.facebook.com/p/La-Casa-de-la-Bachata-61589324541819/" target="_blank" rel="noopener"><span class="ic">👍</span> Facebook</a>
+      <a href="https://www.youtube.com/@LaCasadeLaBachata" target="_blank" rel="noopener"><span class="ic">▶️</span> YouTube</a>
+      <a href="https://www.eventbrite.com/o/la-casa-de-la-bachata-121115158722" target="_blank" rel="noopener"><span class="ic">🎟️</span> Eventbrite</a>
+      <a href="https://posh.vip/g/la-casa-de-la-bachata" target="_blank" rel="noopener"><span class="ic">🎫</span> Posh</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="flagbar thin"></div>
+<footer>
+  <img src="img/logo-badge.webp" alt="" width="64" height="64">
+  <div class="fname">La Casa de la Bachata™</div>
+  <p>Traditional Bachata Events · USA Tour · @lacasadelabachata</p>
+  <p>Placeholder photos from Pexels. Logo, wordmark and event photos are from La Casa de la Bachata's public Instagram and Eventbrite pages.</p>
+  <span class="draft">Draft website prepared by Arnab Chakravarty</span>
+</footer>
+
+<script>
+(function(){
+  var b=document.getElementById('menuBtn'),l=document.getElementById('navlinks');
+  b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+  l.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){l.classList.remove('open');b.setAttribute('aria-expanded','false')})});
+})();
+<\/script>
+</body>
+</html>
