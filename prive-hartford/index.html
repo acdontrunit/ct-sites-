@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Privé | Nightclub in Downtown Hartford, CT</title>
+<meta name="description" content="Privé, a nightclub at 177 Allyn St in downtown Hartford, CT. Event nights, DJs, VIP sections and bottle service. Follow @privehartford on Instagram.">
+<meta property="og:title" content="Privé | Downtown Hartford, CT">
+<meta property="og:image" content="img/hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400;1,6..96,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07060a;--bg2:#0e0b12;--ink:#f3ecdf;--muted:#a79d90;--gold:#d4af5a;--gold2:#f1d58c;--pink:#ff3fa4;--line:rgba(212,175,90,.28);--serif:'Bodoni Moda',Didot,'Bodoni 72',Georgia,serif;--sans:'Montserrat',system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 5vw}
+.eyebrow{font-size:11px;letter-spacing:.42em;text-transform:uppercase;color:var(--gold);font-weight:500}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(40px,6vw,84px);line-height:1;letter-spacing:-.01em}
+h2 em{font-style:italic;color:var(--gold2)}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);border:0}
+
+/* nav */
+header.nav{position:fixed;inset:0 0 auto 0;z-index:40;display:flex;align-items:center;justify-content:space-between;padding:18px 5vw;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
+header.nav.solid{background:rgba(7,6,10,.9);backdrop-filter:blur(10px);border-color:var(--line)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:46px;height:46px;border-radius:50%;border:1px solid var(--line)}
+.navlinks{display:flex;gap:30px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#d9d0c2}
+.navlinks a:hover{color:var(--gold2)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border:1px solid var(--gold);font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:500;transition:all .3s;white-space:nowrap}
+.btn:hover{background:var(--gold);color:#0a0806}
+.btn.fill{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#0a0806;border-color:transparent}
+.btn.fill:hover{box-shadow:0 0 26px rgba(255,63,164,.45)}
+.btn.pink{border-color:var(--pink);color:#ffd3ea}
+.btn.pink:hover{background:var(--pink);color:#0a0806}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);color:var(--ink);padding:9px 14px;font:500 11px var(--sans);letter-spacing:.24em;text-transform:uppercase}
+
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;padding:120px 5vw 90px}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;filter:saturate(1.05) contrast(1.05);animation:kb 22s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.12)}}
+.hero-bg::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(7,6,10,.35),rgba(7,6,10,.88) 75%),linear-gradient(180deg,rgba(7,6,10,.55),rgba(7,6,10,.2) 40%,rgba(7,6,10,1))}
+.hero-in{position:relative;z-index:2;max-width:1000px}
+.hero .logo-big{width:clamp(110px,16vw,190px);height:clamp(110px,16vw,190px);border-radius:50%;margin:0 auto 26px;border:1px solid var(--line);box-shadow:0 0 0 8px rgba(212,175,90,.06),0 0 60px rgba(255,63,164,.25)}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(84px,19vw,250px);line-height:.85;letter-spacing:-.02em;background:linear-gradient(180deg,#fff6df 10%,var(--gold2) 45%,#a67c2e 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 28px rgba(212,175,90,.25))}
+.hero .sub{margin-top:22px;font-size:clamp(11px,1.3vw,14px);letter-spacing:.5em;text-transform:uppercase;color:#e6dccb}
+.hero .sub b{color:var(--pink);font-weight:500;text-shadow:0 0 14px rgba(255,63,164,.7)}
+.hero .ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:40px}
+.hero-side{position:absolute;z-index:2;bottom:34px;left:5vw;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+.hero-side2{position:absolute;z-index:2;bottom:34px;right:5vw;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+
+/* marquee */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;background:var(--bg2);padding:16px 0}
+.marquee-track{display:flex;gap:48px;white-space:nowrap;width:max-content;animation:mq 30s linear infinite;font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.4vw,30px);color:var(--gold2)}
+.marquee-track span::after{content:"✦";margin-left:48px;font-style:normal;color:var(--pink);font-size:.7em;vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+section{padding:14vh 0;position:relative}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-bottom:7vh}
+.sec-head .eyebrow{display:block;margin-bottom:18px}
+.sec-head p{max-width:420px;color:var(--muted)}
+
+/* vibe */
+.vibe-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:6vw;align-items:center}
+.frame{position:relative}
+.frame::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);z-index:0;opacity:.6}
+.frame img{position:relative;z-index:1;width:100%;aspect-ratio:4/5;object-fit:cover}
+.vibe-txt p{color:#cfc5b6;margin-top:22px;max-width:520px}
+.vibe-txt .eyebrow{display:block;margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chip{border:1px solid var(--line);padding:9px 16px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#e3d8c6}
+
+/* nights */
+.nights{background:var(--bg2)}
+.night-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.nc{position:relative;overflow:hidden;min-height:440px;display:flex;flex-direction:column;justify-content:flex-end;padding:30px;border:1px solid var(--line)}
+.nc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.nc:hover img{transform:scale(1.06)}
+.nc::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,6,10,.05),rgba(7,6,10,.92))}
+.nc>*:not(img){position:relative;z-index:2}
+.nc .num{font-family:var(--serif);font-style:italic;color:var(--gold2);font-size:22px}
+.nc h3{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.05;margin:6px 0 10px}
+.nc p{color:#cfc5b6;font-size:15px}
+.note{margin-top:34px;color:var(--muted);font-size:14px}
+
+/* vip */
+.vip{overflow:hidden}
+.vip-in{display:grid;grid-template-columns:.9fr 1.1fr;gap:6vw;align-items:center}
+.vip-panel{border:1px solid var(--gold);padding:clamp(28px,4vw,60px);position:relative;background:linear-gradient(160deg,rgba(212,175,90,.08),rgba(255,63,164,.05))}
+.vip-panel::before,.vip-panel::after{content:"";position:absolute;width:26px;height:26px;border:1px solid var(--gold2)}
+.vip-panel::before{top:-1px;left:-1px;border-right:0;border-bottom:0;transform:translate(-8px,-8px)}
+.vip-panel::after{bottom:-1px;right:-1px;border-left:0;border-top:0;transform:translate(8px,8px)}
+.vip-panel .eyebrow{display:block;margin-bottom:18px}
+.vip-panel p{color:#cfc5b6;margin:22px 0 30px}
+.vip-list{list-style:none;margin:0 0 30px;border-top:1px solid var(--line)}
+.vip-list li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14px;letter-spacing:.08em}
+.vip-list li span:last-child{color:var(--gold2);text-align:right}
+.vip-imgs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.vip-imgs img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.vip-imgs img:nth-child(2){margin-top:48px}
+.vip-imgs img:nth-child(1){margin-bottom:48px}
+
+/* gallery */
+.gal{background:var(--bg2)}
+.gal-grid{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:110px;gap:14px}
+.gal-grid figure{overflow:hidden;position:relative}
+.gal-grid img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s,filter .6s;filter:saturate(.9)}
+.gal-grid figure:hover img{transform:scale(1.05);filter:saturate(1.15)}
+.g1{grid-column:span 5;grid-row:span 4}
+.g2{grid-column:span 4;grid-row:span 2}
+.g3{grid-column:span 3;grid-row:span 4}
+.g4{grid-column:span 4;grid-row:span 2}
+.g5{grid-column:span 3;grid-row:span 3}
+.g6{grid-column:span 5;grid-row:span 3}
+.g7{grid-column:span 4;grid-row:span 3}
+
+/* location */
+.loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:stretch}
+.map-card{position:relative;border:1px solid var(--line);min-height:380px;background:
+  linear-gradient(rgba(212,175,90,.07) 1px,transparent 1px) 0 0/44px 44px,
+  linear-gradient(90deg,rgba(212,175,90,.07) 1px,transparent 1px) 0 0/44px 44px,
+  radial-gradient(circle at 50% 50%,rgba(255,63,164,.14),transparent 60%),var(--bg2);
+  display:flex;align-items:center;justify-content:center;text-align:center;padding:30px}
+.map-pin{width:18px;height:18px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 10px rgba(255,63,164,.18),0 0 40px rgba(255,63,164,.8);margin:0 auto 22px;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 20px rgba(255,63,164,.05),0 0 60px rgba(255,63,164,.9)}}
+.map-card .addr{font-family:var(--serif);font-size:clamp(28px,3.4vw,44px);line-height:1.1}
+.map-card .city{letter-spacing:.3em;text-transform:uppercase;font-size:12px;color:var(--gold2);margin:14px 0 28px}
+.loc-txt .eyebrow{display:block;margin-bottom:18px}
+.info{margin-top:34px;border-top:1px solid var(--line)}
+.info div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.info dt,.info .k{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);padding-top:4px}
+.info a:hover{color:var(--gold2)}
+
+/* contact */
+.contact{background:radial-gradient(ellipse at 50% 0%,rgba(255,63,164,.12),transparent 60%),var(--bg2);text-align:center}
+.contact h2{margin:18px 0 20px}
+.contact p{color:var(--muted);max-width:560px;margin:0 auto 36px}
+.socials{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.soc{display:inline-flex;align-items:center;gap:12px;border:1px solid var(--line);padding:16px 26px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;transition:all .3s}
+.soc:hover{border-color:var(--pink);color:#ffd3ea;box-shadow:0 0 24px rgba(255,63,164,.25)}
+.soc svg{width:18px;height:18px;fill:currentColor}
+
+footer{padding:34px 5vw;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:14px 30px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+footer .draft{color:var(--gold2)}
+
+@media(max-width:900px){
+  .navlinks{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:rgba(7,6,10,.97);border-bottom:1px solid var(--line);padding:10px 5vw 20px}
+  .navlinks.open{display:flex}
+  .navlinks a{padding:14px 0;border-bottom:1px solid rgba(212,175,90,.12)}
+  .menu-toggle{display:inline-block}
+  .nav .btn.navcta{display:none}
+  .vibe-grid,.vip-in,.loc-grid{grid-template-columns:1fr;gap:60px}
+  .night-cards{grid-template-columns:1fr}
+  .nc{min-height:360px}
+  .gal-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}
+  .gal-grid figure{grid-column:span 1!important;grid-row:span 2!important}
+  .g1{grid-column:span 2!important}
+  .hero-side,.hero-side2{display:none}
+  section{padding:10vh 0}
+  .info div{grid-template-columns:1fr;gap:4px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Privé home"><img src="img/logo.webp" alt="Privé logo" width="46" height="46"></a>
+  <nav class="navlinks" id="navlinks" aria-label="Main">
+    <a href="#vibe">The Vibe</a>
+    <a href="#nights">Nights</a>
+    <a href="#vip">VIP &amp; Bottles</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#location">Location</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div style="display:flex;gap:10px;align-items:center">
+    <a class="btn navcta" href="https://www.instagram.com/privehartford/" target="_blank" rel="noopener">Instagram</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navlinks">Menu</button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top">
+  <div class="hero-bg"><img src="img/hero.webp" alt="Crowd dancing under stage lights at a nightclub" fetchpriority="high"></div>
+  <div class="hero-in">
+    <img class="logo-big" src="img/logo.webp" alt="Privé logo" width="190" height="190">
+    <h1>Privé</h1>
+    <div class="sub">Nightclub <b>✦</b> Downtown Hartford, CT</div>
+    <div class="ctas">
+      <a class="btn fill" href="#vip">VIP &amp; Bottle Service</a>
+      <a class="btn" href="#nights">Upcoming Nights</a>
+    </div>
+  </div>
+  <div class="hero-side">177 Allyn St · Hartford</div>
+  <div class="hero-side2">@privehartford</div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track"><span>Privé</span><span>Downtown Hartford</span><span>Event Nights</span><span>VIP Sections</span><span>Bottle Service</span><span>Guest DJs</span><span>Privé</span><span>Downtown Hartford</span><span>Event Nights</span><span>VIP Sections</span><span>Bottle Service</span><span>Guest DJs</span></div>
+</div>
+
+<section id="vibe">
+  <div class="wrap vibe-grid">
+    <div class="frame"><img src="img/vibe.webp" alt="DJ playing for a crowd with hands raised under colored lights"></div>
+    <div class="vibe-txt">
+      <span class="eyebrow">The Vibe</span>
+      <h2>After dark on <em>Allyn Street</em></h2>
+      <p>Privé is a nightclub in the heart of downtown Hartford, hosting event nights with DJs, live performers and party promoters from around Connecticut and beyond.</p>
+      <p>From dance-floor anthems to bachata nights, follow along on Instagram to see what's coming up next.</p>
+      <div class="chips"><span class="chip">Downtown Hartford</span><span class="chip">DJ Nights</span><span class="chip">VIP Sections</span><span class="chip">Bottle Service</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="nights" id="nights">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">Events &amp; Nights</span><h2>What's <em>on</em></h2></div>
+      <p>Lineups, dates and ticket details are announced on our Instagram. Check @privehartford before you head out.</p>
+    </div>
+    <div class="night-cards">
+      <article class="nc"><img src="img/dj.webp" alt="DJ at the decks under red and blue haze"><span class="num">01</span><h3>DJ &amp; Event Nights</h3><p>Guest DJs and hosted parties. See Instagram for the latest lineup.</p></article>
+      <article class="nc"><img src="img/dance.webp" alt="People dancing with arms raised in a club"><span class="num">02</span><h3>Dance Nights</h3><p>Nights built around the music and the dance floor. Announced on Instagram.</p></article>
+      <article class="nc"><img src="img/crowd.webp" alt="Concert crowd with hands up facing a lit stage"><span class="num">03</span><h3>Live Performances</h3><p>Live artists and special events. Tickets and tables are shared on Instagram.</p></article>
+    </div>
+    <p class="note">Hours, cover and age requirements can vary by event. Check the event post or message @privehartford for details.</p>
+  </div>
+</section>
+
+<section class="vip" id="vip">
+  <div class="wrap vip-in">
+    <div class="vip-imgs">
+      <img src="img/champagne.webp" alt="Glasses of champagne on a table in low light">
+      <img src="img/bottles.webp" alt="Bottles chilling in an ice bucket">
+    </div>
+    <div class="vip-panel">
+      <span class="eyebrow">VIP &amp; Bottle Service</span>
+      <h2>Reserve your <em>section</em></h2>
+      <p>Planning a birthday, a night out with friends or a celebration? Reach out about VIP sections and bottle service.</p>
+      <ul class="vip-list">
+        <li><span>VIP sections</span><span>Inquire on Instagram</span></li>
+        <li><span>Bottle service</span><span>Inquire on Instagram</span></li>
+        <li><span>Birthdays &amp; groups</span><span>Message for details</span></li>
+      </ul>
+      <a class="btn fill" href="https://www.instagram.com/privehartford/" target="_blank" rel="noopener">Message @privehartford &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<section class="gal" id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">Gallery</span><h2>Inside the <em>night</em></h2></div>
+      <p>More photos and videos are on our Instagram.</p>
+    </div>
+    <div class="gal-grid">
+      <figure class="g1"><img src="img/crowd.webp" alt="Crowd with hands raised toward the stage"></figure>
+      <figure class="g2"><img src="img/decks.webp" alt="DJ mixer lit by pink and blue lights"></figure>
+      <figure class="g3"><img src="img/dance.webp" alt="Dancers on the dance floor"></figure>
+      <figure class="g4"><img src="img/bar.webp" alt="Guests enjoying drinks at a nightclub"></figure>
+      <figure class="g5"><img src="img/cocktail.webp" alt="Cocktail on a bar top"></figure>
+      <figure class="g6"><img src="img/djhands.webp" alt="DJ's hands on the mixer"></figure>
+      <figure class="g7"><img src="img/martini.webp" alt="Martini with olives"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="location">
+  <div class="wrap loc-grid">
+    <div class="loc-txt">
+      <span class="eyebrow">Location</span>
+      <h2>Find <em>Privé</em></h2>
+      <dl class="info">
+        <div><span class="k">Address</span><a href="https://www.google.com/maps/search/?api=1&amp;query=177+Allyn+St%2C+Hartford%2C+CT+06103" target="_blank" rel="noopener">177 Allyn St, Hartford, CT 06103</a></div>
+        <div><span class="k">Area</span><span>Downtown Hartford, Connecticut</span></div>
+        <div><span class="k">Hours</span><span>See Instagram for event dates and door times</span></div>
+        <div><span class="k">Instagram</span><a href="https://www.instagram.com/privehartford/" target="_blank" rel="noopener">@privehartford</a></div>
+      </dl>
+    </div>
+    <div class="map-card">
+      <div>
+        <div class="map-pin"></div>
+        <div class="addr">177 Allyn St</div>
+        <div class="city">Hartford, CT 06103</div>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=177+Allyn+St%2C+Hartford%2C+CT+06103" target="_blank" rel="noopener">Get Directions &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <span class="eyebrow">Contact &amp; Socials</span>
+    <h2>See you <em>tonight</em></h2>
+    <p>For sections, bottle service, tables and event info, send us a message on Instagram.</p>
+    <div class="socials">
+      <a class="soc" href="https://www.instagram.com/privehartford/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zM17.8 6.2a1 1 0 1 1-1 1 1 1 0 0 1 1-1z"/></svg>@privehartford</a>
+      <a class="soc" href="https://www.google.com/maps/search/?api=1&amp;query=177+Allyn+St%2C+Hartford%2C+CT+06103" target="_blank" rel="noopener">Directions</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <span>Privé · 177 Allyn St, Hartford, CT</span>
+  <span>Photos are placeholder stock images from Pexels; the logo is from Privé's Instagram.</span>
+  <span class="draft">Draft website prepared by Arnab Chakravarty</span>
+</footer>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav'),links=document.getElementById('navlinks'),btn=document.getElementById('menuToggle');
+  function sc(){nav.classList.toggle('solid',scrollY>40)}addEventListener('scroll',sc,{passive:true});sc();
+  btn.onclick=function(){var o=links.classList.toggle('open');btn.setAttribute('aria-expanded',o)};
+  links.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){links.classList.remove('open');btn.setAttribute('aria-expanded','false')})});
+})();
+<\/script>
+</body>
+</html>
