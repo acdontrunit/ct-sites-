@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ari's Cookie Bakery · Back with love ♥</title>
+<meta name="description" content="Ari's Cookie Bakery: cookies from your school baker. A new flavor every week, $5 each. Order by DM on Instagram @cookiesmadeby_ari.">
+<style>
+@font-face{font-family:"Sniglet";src:url("fonts/Sniglet-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Sniglet";src:url("fonts/Sniglet-ExtraBold.ttf") format("truetype");font-weight:800;font-display:swap}
+@font-face{font-family:"Nunito";src:url("fonts/Nunito-VariableFont_wght.ttf") format("truetype");font-weight:200 1000;font-display:swap}
+@font-face{font-family:"Patrick Hand";src:url("fonts/PatrickHand-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+
+:root{
+  --pink:#f4a9c4;
+  --pink-deep:#e57aa3;
+  --pink-ink:#c2557f;
+  --gingham:#f7c3d6;
+  --cream:#fff6f1;
+  --paper:#fffaf6;
+  --ink:#5a3344;
+  --ink-soft:#7d5264;
+  --blue:#3f86d6;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  color:var(--ink);
+  font-family:"Nunito",system-ui,sans-serif;
+  font-size:17px;
+  line-height:1.55;
+  background-color:#fbd9e5;
+  background-image:
+    linear-gradient(90deg, rgba(233,126,165,.28) 50%, transparent 50%),
+    linear-gradient(rgba(233,126,165,.28) 50%, transparent 50%),
+    linear-gradient(90deg, rgba(255,255,255,.35) 50%, transparent 50%),
+    linear-gradient(rgba(255,255,255,.35) 50%, transparent 50%);
+  background-size:44px 44px, 44px 44px, 22px 22px, 22px 22px;
+  background-position:0 0, 0 0, 11px 11px, 11px 11px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--pink-ink)}
+h1,h2,h3,.display{font-family:"Sniglet",cursive;font-weight:800;margin:0;line-height:1.08}
+.hand{font-family:"Patrick Hand",cursive;font-weight:400}
+
+/* scalloped gingham strip */
+.scallop{
+  height:18px;
+  background:
+    radial-gradient(circle at 11px 0, #fbd9e5 10px, transparent 10.5px) 0 0/22px 18px repeat-x,
+    linear-gradient(90deg,#f3a9c4 50%,#f8c9da 50%) 0 0/22px 100%;
+}
+.wrap{width:min(1080px,100% - 32px);margin-inline:auto}
+
+/* header */
+header.top{padding:14px 0 6px}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{
+  white-space:nowrap;
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--paper);border:2px solid #f2b3ca;border-radius:999px;
+  padding:7px 16px 7px 12px;text-decoration:none;color:var(--pink-ink);
+  font-family:"Sniglet",cursive;font-weight:800;font-size:1.05rem;
+  box-shadow:0 3px 0 #efacc5;
+}
+.brand .heart{color:#ef6f9f}
+nav.mini{display:none;gap:18px;font-family:"Sniglet",cursive;font-size:1rem}
+nav.mini a{text-decoration:none;color:var(--ink)}
+.ig-pill{
+  text-decoration:none;font-family:"Sniglet",cursive;color:#fff;background:var(--pink-deep);
+  border-radius:999px;padding:7px 14px;font-size:.95rem;box-shadow:0 3px 0 #c85d88;white-space:nowrap;
+}
+
+/* hero */
+.hero{padding:18px 0 30px;position:relative}
+.hero .wrap{display:grid;gap:22px;align-items:center}
+.hero-photo{max-width:440px;margin-inline:auto;width:100%}
+.hero-copy{text-align:center;position:relative}
+.kicker{
+  display:inline-block;font-family:"Patrick Hand",cursive;font-size:1.35rem;color:var(--pink-ink);
+  background:#fff;border:2px dashed #f0a6c1;border-radius:999px;padding:2px 18px;transform:rotate(-2deg);
+}
+.hero h1{
+  font-size:clamp(2.7rem,12vw,5.2rem);color:#e46d9b;margin:14px 0 4px;
+  text-shadow:3px 3px 0 #fff, 5px 5px 0 #f6bcd0;
+  letter-spacing:.5px;
+}
+.hero h1 span{display:block}
+.tagline{
+  font-family:"Sniglet",cursive;font-weight:800;font-size:clamp(1.4rem,5.5vw,2.1rem);
+  color:var(--ink);letter-spacing:2px;text-transform:uppercase;margin:6px 0 10px;
+}
+.tagline .heart{color:#ef6f9f}
+.hero p.lead{max-width:34ch;margin:0 auto 18px;font-size:1.08rem;color:var(--ink-soft)}
+.btn{
+  white-space:nowrap;
+  display:inline-flex;align-items:center;gap:8px;text-decoration:none;
+  font-family:"Sniglet",cursive;font-weight:800;font-size:1.15rem;
+  background:#fff;color:var(--pink-ink);border:2.5px solid var(--pink-deep);border-radius:999px;
+  padding:10px 22px;box-shadow:0 4px 0 var(--pink-deep);
+}
+.btn.solid{background:var(--pink-deep);color:#fff;border-color:#c85d88;box-shadow:0 4px 0 #b94f7a}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+
+.polaroid{
+  background:#fff;padding:12px 12px 14px;border-radius:6px;
+  box-shadow:0 10px 24px rgba(150,60,100,.22), 0 2px 0 rgba(255,255,255,.8) inset;
+  position:relative;
+}
+.polaroid img{width:100%;aspect-ratio:1/1.02;object-fit:cover;object-position:50% 60%;border-radius:3px}
+.polaroid .cap{font-family:"Patrick Hand",cursive;text-align:center;font-size:1.45rem;color:var(--pink-ink);padding-top:8px;line-height:1.1}
+.tape{
+  position:absolute;width:92px;height:26px;background:rgba(255,214,228,.85);
+  border-left:2px dashed rgba(255,255,255,.8);border-right:2px dashed rgba(255,255,255,.8);
+  top:-12px;left:50%;transform:translateX(-50%) rotate(-3deg);
+  box-shadow:0 1px 2px rgba(0,0,0,.08);
+}
+.hero-photo{position:relative;transform:rotate(2.5deg);margin:6px 14px 0}
+.sticker{
+  position:absolute;right:-6px;bottom:44px;transform:rotate(9deg);
+  background:#fff3a8;color:#7a4a1d;font-family:"Patrick Hand",cursive;font-size:1.25rem;
+  padding:8px 14px;border-radius:50% 46% 52% 48%;border:2px solid #f0d36a;
+  box-shadow:2px 3px 0 rgba(160,110,40,.18);line-height:1.05;text-align:center;
+}
+.doodle{position:absolute;pointer-events:none}
+.spark{fill:#fff;stroke:#f08fb3;stroke-width:1.5}
+
+/* section headings */
+section{padding:34px 0}
+.sec-head{text-align:center;margin-bottom:22px;position:relative}
+.sec-head h2{font-size:clamp(2rem,8vw,3rem);color:#d95f8d;text-shadow:2px 2px 0 #fff}
+.sec-head .sub{font-family:"Patrick Hand",cursive;font-size:1.35rem;color:var(--ink-soft);margin-top:4px}
+
+/* flyer: this week's flavor */
+.week{padding-top:10px}
+.flyer{
+  position:relative;background:var(--cream);
+  border:10px solid transparent;
+  border-image: repeating-linear-gradient(45deg,#f6b8cd 0 12px,#fde3ec 12px 24px) 10;
+  border-radius:0;
+  padding:22px 16px 18px;
+  box-shadow:0 14px 30px rgba(150,60,100,.2);
+  max-width:860px;margin:0 auto;
+}
+.flyer::before{
+  content:"";position:absolute;inset:8px;border:2.5px solid #f3a9c4;border-radius:26px;pointer-events:none;
+}
+.flyer-badge{
+  display:block;width:max-content;max-width:100%;margin:0 auto 6px;text-align:center;
+  background:#fff;border:3px solid #fff;outline:2px solid #f4b7cc;border-radius:999px;
+  padding:6px 26px 4px;box-shadow:0 0 0 5px #fff;
+}
+.flyer-badge b{display:block;font-family:"Sniglet",cursive;font-weight:800;color:#e57aa3;font-size:clamp(1.2rem,5vw,1.8rem);letter-spacing:1px}
+.flyer-badge small{display:block;font-family:"Sniglet",cursive;font-size:.8rem;letter-spacing:2px;color:var(--ink)}
+.flyer h2.headline{
+  text-align:center;font-size:clamp(1.9rem,7.5vw,3.1rem);color:#ee8fb2;
+  -webkit-text-stroke:1.5px #c9557f;paint-order:stroke fill;
+  text-shadow:2px 3px 0 #f9d3e1;margin:14px 0 16px;text-transform:uppercase;
+}
+.flyer-body{display:grid;gap:18px;align-items:center;position:relative;z-index:1}
+.frame{
+  position:relative;padding:12px;background:#f7bfd2;border-radius:22px;
+  box-shadow:0 0 0 3px #e88bae, 0 0 0 6px #fbd3e1, 0 0 0 8px #e88bae;
+}
+.frame img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;border:3px solid #fff}
+.flyer-info{text-align:center}
+.label{
+  display:inline-block;background:#fff;border:2px solid #efb0c7;border-radius:14px;padding:8px 16px;
+  font-family:"Sniglet",cursive;line-height:1.2;
+}
+.label b{display:block;font-size:1.25rem;color:var(--ink)}
+.label span{font-size:.95rem;color:var(--pink-ink)}
+.price{
+  font-family:"Sniglet",cursive;font-weight:800;font-size:clamp(2.6rem,10vw,4rem);color:#f29aba;
+  -webkit-text-stroke:2px #c9557f;paint-order:stroke fill;text-shadow:3px 3px 0 #fbd3e1;
+  margin:10px 0 4px;letter-spacing:1px;
+}
+.flyer-note{font-family:"Patrick Hand",cursive;font-size:1.4rem;color:var(--ink);margin:4px 0}
+.flyer-foot{
+  position:relative;z-index:1;text-align:center;margin-top:18px;padding-top:12px;border-top:2px dotted #f0a6c1;
+}
+.flyer-foot .thanks{font-family:"Sniglet",cursive;font-weight:800;text-transform:uppercase;font-size:clamp(1.05rem,4.2vw,1.45rem);letter-spacing:.5px}
+.flyer-foot .shop{font-family:"Sniglet",cursive;font-size:.95rem;letter-spacing:1px;color:var(--ink-soft);margin-top:2px}
+.flyer .hearts{position:absolute;font-size:1.6rem;color:#f28cb0;z-index:1}
+.posted{font-family:"Patrick Hand",cursive;color:var(--ink-soft);font-size:1.15rem}
+
+/* menu */
+.menu-grid{display:grid;grid-template-columns:1fr;gap:26px 20px}
+.card{
+  background:var(--paper);border-radius:22px;padding:12px 12px 16px;position:relative;
+  border:2px solid #f5c2d4;box-shadow:0 6px 0 #f3b6cc, 0 12px 22px rgba(150,60,100,.12);
+}
+.card:nth-child(odd){transform:rotate(-1deg)}
+.card:nth-child(even){transform:rotate(1deg)}
+.card .pic{position:relative;border-radius:16px;overflow:hidden;border:3px solid #f7c6d7;background:#fde8ef}
+.card .pic img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.card h3{font-size:1.55rem;color:#d95f8d;margin:12px 4px 2px;text-align:center}
+.card .tag{display:block;text-align:center;font-family:"Patrick Hand",cursive;font-size:1.2rem;color:var(--ink-soft);min-height:1.4em}
+.card .row{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:6px}
+.card .p{font-family:"Sniglet",cursive;font-weight:800;font-size:1.5rem;color:#fff;background:var(--pink-deep);border-radius:999px;padding:2px 16px 3px;box-shadow:0 3px 0 #c25a84}
+.ribbon{
+  position:absolute;top:-12px;left:14px;z-index:2;transform:rotate(-6deg);
+  background:#fff3a8;color:#7a4a1d;border:2px solid #efd06a;border-radius:8px;
+  font-family:"Patrick Hand",cursive;font-size:1.1rem;padding:1px 10px;box-shadow:1px 2px 0 rgba(150,100,30,.15);
+}
+.ribbon.blue{background:#d8ecff;border-color:#9cc6f0;color:#24538a}
+.ribbon.pink{background:#ffd9e7;border-color:#f0a3c0;color:#a33d67}
+.menu-note{text-align:center;margin-top:26px;font-family:"Patrick Hand",cursive;font-size:1.35rem;color:var(--ink)}
+
+/* how to order */
+.order-box{
+  background:var(--paper);border:3px dashed #efa9c3;border-radius:28px;padding:24px 18px;
+  max-width:860px;margin:0 auto;position:relative;
+}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:16px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:start}
+.steps li::before{
+  counter-increment:s;content:counter(s);
+  width:48px;height:48px;border-radius:50% 46% 52% 48%;display:grid;place-items:center;
+  background:#ffd6e5;color:#c2557f;font-family:"Sniglet",cursive;font-weight:800;font-size:1.5rem;
+  border:2px solid #f0a6c1;
+}
+.steps h3{font-size:1.3rem;color:#d95f8d;margin-bottom:2px}
+.steps p{margin:0;color:var(--ink-soft)}
+.order-cta{text-align:center;margin-top:22px}
+
+/* allergens */
+.allergy{
+  max-width:760px;margin:0 auto;background:#fffdf3;border:2px solid #efd9a0;border-radius:20px;
+  padding:18px 18px 16px;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;
+  box-shadow:0 5px 0 #f3e3b6;
+}
+.allergy .ico{font-size:2rem;line-height:1}
+.allergy h2{font-size:1.4rem;color:#a8772a;margin-bottom:4px}
+.allergy p{margin:0;font-size:.98rem}
+.allergy .verbatim{font-weight:700}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 14px}
+.gallery figure{margin:0;background:#fff;padding:8px 8px 6px;border-radius:4px;box-shadow:0 8px 18px rgba(150,60,100,.18)}
+.gallery figure:nth-child(3n+1){transform:rotate(-2deg)}
+.gallery figure:nth-child(3n+2){transform:rotate(1.6deg)}
+.gallery figure:nth-child(3n){transform:rotate(-.8deg)}
+.gallery img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.gallery figcaption{font-family:"Patrick Hand",cursive;text-align:center;color:var(--pink-ink);font-size:1.15rem;padding-top:5px;line-height:1.1}
+
+/* instagram band */
+.ig-band{
+  text-align:center;background:var(--paper);border-radius:30px;padding:28px 18px;max-width:760px;margin:0 auto;
+  border:2px solid #f5c2d4;box-shadow:0 6px 0 #f3b6cc;position:relative;
+}
+.ig-band .handle{font-family:"Sniglet",cursive;font-weight:800;font-size:clamp(1.6rem,7vw,2.4rem);color:#d95f8d;display:block;margin:4px 0 6px;text-decoration:none}
+.ig-band p{margin:0 0 16px;color:var(--ink-soft)}
+.also{font-family:"Patrick Hand",cursive;font-size:1.15rem;color:var(--ink-soft);margin-top:14px !important}
+
+footer{margin-top:30px;background:#f7c3d6;text-align:center;padding:18px 16px 22px;font-size:.95rem;color:#6d3f52}
+footer .thanks{font-family:"Sniglet",cursive;font-weight:800;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px}
+footer .draft{font-size:.9rem}
+
+@media (min-width:720px){
+  nav.mini{display:flex}
+  .hero{padding:36px 0 50px}
+  .hero .wrap{grid-template-columns:1.05fr .95fr;gap:40px}
+  .hero-copy{text-align:left}
+  .hero p.lead{margin-left:0}
+  .btns{justify-content:flex-start}
+  .hero-photo{margin:0 20px 0 10px}
+  .flyer{padding:30px 40px 24px}
+  .flyer-body{grid-template-columns:.9fr 1.1fr;gap:40px}
+  .menu-grid{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr);gap:20px}
+  .steps li{grid-template-columns:1fr;text-align:center;justify-items:center}
+  .gallery{grid-template-columns:repeat(3,1fr);gap:28px 24px}
+}
+@media (min-width:720px) and (max-width:900px){
+  .menu-grid{grid-template-columns:repeat(2,1fr)}
+}
+
+@media (max-width:420px){
+  .top .wrap{gap:8px}
+  .brand{font-size:.95rem;padding:6px 12px 6px 10px}
+  .ig-pill{font-size:.85rem;padding:6px 11px}
+}
+@media (max-width:374px){
+  .brand{font-size:.86rem;padding:6px 9px 6px 8px}
+  .ig-pill{font-size:.78rem;padding:6px 9px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="heart">♥</span> Ari's Cookie Bakery</a>
+    <nav class="mini" aria-label="Sections">
+      <a href="#week">This week</a>
+      <a href="#menu">Flavors</a>
+      <a href="#order">Order</a>
+      <a href="#gallery">Photos</a>
+    </nav>
+    <a class="ig-pill" href="https://www.instagram.com/cookiesmadeby_ari/" target="_blank" rel="noopener">@cookiesmadeby_ari</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <span class="kicker">your school baker 🍪</span>
+        <h1><span>Ari's</span><span>Cookie Bakery</span></h1>
+        <p class="tagline">Back with love <span class="heart">♥</span></p>
+        <p class="lead">A new flavor drops every week, and every cookie is $5.</p>
+        <div class="btns">
+          <a class="btn solid" href="https://www.instagram.com/cookiesmadeby_ari/" target="_blank" rel="noopener">Order by DM ♥</a>
+          <a class="btn" href="#menu">See the flavors</a>
+        </div>
+        <svg class="doodle" style="left:-6px;top:-18px" width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path class="spark" d="M12 1l2.4 7.2L22 12l-7.6 3.8L12 23l-2.4-7.2L2 12l7.6-3.8z"/></svg>
+      </div>
+      <div class="polaroid hero-photo">
+        <span class="tape" aria-hidden="true"></span>
+        <img src="img/hero-cookies-cream-tray.webp" width="1169" height="1267" alt="Tray of Cookies &amp; Cream cookies with white drizzle, cookie crumbs and a white chocolate square on top" fetchpriority="high">
+        <div class="cap">Cookies &amp; Cream ♥</div>
+        <span class="sticker">$5<br>each</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="scallop" aria-hidden="true"></div>
+
+  <!-- THIS WEEK -->
+  <section class="week" id="week">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>This week's flavor</h2>
+        <div class="sub">a new one drops every week ✧</div>
+      </div>
+      <article class="flyer">
+        <span class="hearts" style="left:22px;top:34px" aria-hidden="true">♥</span>
+        <span class="hearts" style="right:24px;bottom:70px" aria-hidden="true">♥</span>
+        <div class="flyer-badge">
+          <b>ARI'S COOKIE BAKERY</b>
+          <small>BACK WITH LOVE ♥</small>
+        </div>
+        <h2 class="headline">The cookie you<br>all been waiting for</h2>
+        <div class="flyer-body">
+          <div class="frame">
+            <img src="img/cookie-monster-story.webp" width="855" height="1130" alt="Cookie Monster cookie broken in half, showing blue dough with Oreo pieces and chocolate chips inside" loading="lazy">
+          </div>
+          <div class="flyer-info">
+            <div class="label"><b>Cookie Monster Cookies</b><span>(THIS WEEK'S FAVORITE!)</span></div>
+            <div class="price">$5 EACH</div>
+            <p class="flyer-note">Cookie Monster is BACKKK!!! 🍪</p>
+            <p class="posted">posted December 5</p>
+            <a class="btn solid" href="https://www.instagram.com/cookiesmadeby_ari/" target="_blank" rel="noopener">DM to order</a>
+          </div>
+        </div>
+        <div class="flyer-foot">
+          <div class="thanks">Thank you for supporting your school baker!</div>
+          <div class="shop">ARI'S COOKIE SHOP! 🍪 💖</div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>The flavor menu</h2>
+        <div class="sub">every cookie $5 each ♥</div>
+      </div>
+      <div class="menu-grid">
+        <article class="card">
+          <span class="ribbon blue">back Dec 5!</span>
+          <div class="pic"><img src="img/cookie-monster-flyer.webp" width="760" height="700" alt="Cookie Monster cookie cut in half" loading="lazy"></div>
+          <h3>Cookie Monster</h3>
+          <span class="tag">"the cookie you all been waiting for"</span>
+          <div class="row"><span class="p">$5 each</span></div>
+        </article>
+
+        <article class="card">
+          <span class="ribbon">most popular ♥</span>
+          <div class="pic"><img src="img/red-velvet.webp" width="760" height="736" alt="Red Velvet cookie with white drizzle and cookie crumbs" loading="lazy"></div>
+          <h3>Red Velvet</h3>
+          <span class="tag">last year's favorite is back</span>
+          <div class="row"><span class="p">$5 each</span></div>
+        </article>
+
+        <article class="card">
+          <span class="ribbon pink">most voted for</span>
+          <div class="pic"><img src="img/birthday-cake.webp" width="760" height="716" alt="Birthday Cake cookie with white drizzle, rainbow sprinkles and a golden Oreo" loading="lazy"></div>
+          <h3>Birthday Cake</h3>
+          <span class="tag">new flavor this week (Nov 22)</span>
+          <div class="row"><span class="p">$5 each</span></div>
+        </article>
+
+        <article class="card">
+          <div class="pic"><img src="img/hero-cookies-cream-tray.webp" width="1169" height="1267" alt="Cookies &amp; Cream cookies with white drizzle and a white chocolate square" loading="lazy"></div>
+          <h3>Cookies &amp; Cream</h3>
+          <span class="tag">this week's favorite (Nov 18)</span>
+          <div class="row"><span class="p">$5 each</span></div>
+        </article>
+
+        <article class="card">
+          <div class="pic"><img src="img/ferrero-nutella.webp" width="1170" height="940" alt="Ferrero Nutella cookies with chocolate drizzle and a Ferrero Rocher on top" loading="lazy"></div>
+          <h3>Ferrero Nutella</h3>
+          <span class="tag">Nutella frosting, drizzle &amp; a Ferrero Rocher</span>
+          <div class="row"><span class="p">$5 each</span></div>
+        </article>
+
+        <article class="card">
+          <div class="pic"><img src="img/lotus-biscoff.webp" width="1170" height="1115" alt="Lotus Biscoff cookies topped with a Biscoff biscuit on a cooling rack" loading="lazy"></div>
+          <h3>Lotus Biscoff</h3>
+          <span class="tag">topped with a Biscoff biscuit</span>
+          <div class="row"><span class="p">$5 each</span></div>
+        </article>
+
+        <article class="card">
+          <div class="pic"><img src="img/fruity-pebbles.webp" width="760" height="760" alt="Fruity Pebbles cookies with white drizzle" loading="lazy"></div>
+          <h3>Fruity Pebbles</h3>
+          <span class="tag">with colorful cereal on top</span>
+          <div class="row"><span class="p">$5 each</span></div>
+        </article>
+      </div>
+      <p class="menu-note">Flavors rotate every week, so follow <a href="https://www.instagram.com/cookiesmadeby_ari/" target="_blank" rel="noopener">@cookiesmadeby_ari</a> to catch the next drop ✧</p>
+    </div>
+  </section>
+
+  <!-- HOW TO ORDER -->
+  <section id="order">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>How to order</h2>
+        <div class="sub">3 little steps ♥</div>
+      </div>
+      <div class="order-box">
+        <ol class="steps">
+          <li>
+            <div><h3>Check the weekly drop</h3><p>Ari posts a new flavor every week on Instagram.</p></div>
+          </li>
+          <li>
+            <div><h3>DM on Instagram</h3><p>Send a message to <a href="https://www.instagram.com/cookiesmadeby_ari/" target="_blank" rel="noopener">@cookiesmadeby_ari</a> to order. Cookies are $5 each.</p></div>
+          </li>
+          <li>
+            <div><h3>Follow for the next flavor</h3><p>Follow along so you don't miss next week's flavor.</p></div>
+          </li>
+        </ol>
+        <div class="order-cta">
+          <a class="btn solid" href="https://www.instagram.com/cookiesmadeby_ari/" target="_blank" rel="noopener">DM @cookiesmadeby_ari ♥</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALLERGENS -->
+  <section id="allergens" style="padding-top:10px">
+    <div class="wrap">
+      <div class="allergy">
+        <div class="ico" aria-hidden="true">⚠️</div>
+        <div>
+          <h2>Allergen concerns</h2>
+          <p class="verbatim">Contains soy beans, milk, wheat ingredients, eggs, and may contain traces of peanuts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>From Ari's kitchen</h2>
+        <div class="sub">straight from her Instagram ✧</div>
+      </div>
+      <div class="gallery">
+        <figure><img src="img/hero-cookies-cream-tray.webp" alt="Cookies &amp; Cream cookies on a tray" loading="lazy"><figcaption>Cookies &amp; Cream</figcaption></figure>
+        <figure><img src="img/mix-must-try.webp" alt="Mix of red velvet, cookies and cream and Fruity Pebbles cookies with a 'must try' sticker" loading="lazy"><figcaption>must try ♥</figcaption></figure>
+        <figure><img src="img/cookie-monster-story.webp" alt="Cookie Monster cookie broken open" loading="lazy"><figcaption>Cookie Monster 🍪</figcaption></figure>
+        <figure><img src="img/lotus-biscoff.webp" alt="Lotus Biscoff cookies on a cooling rack" loading="lazy"><figcaption>Lotus Biscoff</figcaption></figure>
+        <figure><img src="img/blue-drizzled-from-the-kitchen.webp" alt="Blue cookies with white drizzle and crumble on top" loading="lazy"><figcaption>from the kitchen ♥</figcaption></figure>
+        <figure><img src="img/ferrero-nutella.webp" alt="Ferrero Nutella cookies" loading="lazy"><figcaption>Ferrero Nutella</figcaption></figure>
+        <figure><img src="img/birthday-cake.webp" alt="Birthday Cake cookie" loading="lazy"><figcaption>Birthday Cake</figcaption></figure>
+        <figure><img src="img/red-velvet.webp" alt="Red Velvet cookie" loading="lazy"><figcaption>Red Velvet</figcaption></figure>
+        <figure><img src="img/fruity-pebbles.webp" alt="Fruity Pebbles cookies" loading="lazy"><figcaption>Fruity Pebbles</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM -->
+  <section id="instagram">
+    <div class="wrap">
+      <div class="ig-band">
+        <div class="hand" style="font-size:1.4rem;color:var(--ink-soft)">find Ari on Instagram</div>
+        <a class="handle" href="https://www.instagram.com/cookiesmadeby_ari/" target="_blank" rel="noopener">@cookiesmadeby_ari</a>
+        <p>Follow for the weekly flavor drops and send your order by DM.</p>
+        <a class="btn solid" href="https://www.instagram.com/cookiesmadeby_ari/" target="_blank" rel="noopener">Follow on Instagram</a>
+        <p class="also">Her flyers also say: Ari's Cookie Shop! 🍪💖 @ari_bakes</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="scallop" aria-hidden="true"></div>
+<footer>
+  <div class="thanks">Thank you for supporting your school baker! ♥</div>
+  <div class="draft">Draft website prepared by Arnab Chakravarty</div>
+</footer>
+
+</body>
+</html>
